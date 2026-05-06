@@ -1,0 +1,1 @@
+Cloud-based smart attendance system with ESP32 + DHT22 IoT temperature monitoring using AWS S3, API Gateway, Lambda, and DynamoDB.

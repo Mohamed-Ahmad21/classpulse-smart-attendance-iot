@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClassPulse | Attendance</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+<div class="main-card">
+
+  <!-- LEFT -->
+  <div class="left-panel">
+    <h2 class="brand">ClassPulse</h2>
+
+    <!-- Attendance Form -->
+    <form id="attendanceForm">
+
+      <div class="input-group-custom">
+        <label class="form-label">Name</label>
+        <input id="studentName" type="text" class="form-control" placeholder="Enter your name" required>
+      </div>
+
+      <div class="input-group-custom">
+        <label class="form-label">Email</label>
+        <input id="studentEmail" type="email" class="form-control" placeholder="Enter your email" required>
+      </div>
+
+      <div class="input-group-custom">
+        <label class="form-label">Section</label>
+        <input id="studentSection" type="text" class="form-control" placeholder="Enter your section" required>
+      </div>
+
+      <div class="input-group-custom">
+        <label class="form-label">Number</label>
+        <input id="studentNumber" type="text" class="form-control" placeholder="Enter your number" required>
+      </div>
+
+      <button type="submit" class="btn-submit">Submit</button>
+
+      <p id="msg" class="mt-3"></p>
+
+    </form>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="right-panel">
+
+    <div class="nav-custom">
+      <a href="index.html" class="active">Attendance</a>
+      <a href="temperature.html">Temp</a>
+      <a href="admin.html">Admin</a>
+    </div>
+
+    <div class="content-block">
+      <h3>Stay on Track</h3>
+      <p>
+        Keep your attendance updated in seconds.<br>
+        Just enter your details and check in<br>
+        simple, fast, and accurate.
+      </p>
+    </div>
+
+    <div class="content-block second">
+      <h3>Smart Attendance System</h3>
+      <p>
+        ClassPulse helps you record your<br>
+        attendance efficiently and securely.<br>
+        All records are organized and accessible<br>
+        when needed.
+      </p>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- JS -->
+<script src="./js/main.js"></script>
+
+</body>
+</html>
